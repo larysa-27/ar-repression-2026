@@ -1,0 +1,23 @@
+# data and large files — deposited in GEO instead
+*.bam
+*.bai
+*.bw
+*.bigWig
+*.wig
+*.gz
+*.fq
+*.fastq
+*.h5
+*.counts
+# office and figure outputs
+*.pptx
+*.docx
+*.pdf
+*.png
+~$*
+.DS_Store
+# environments
+.Rhistory
+.RData
+__pycache__/
+*.pyc
